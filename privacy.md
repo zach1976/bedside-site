@@ -1,6 +1,6 @@
 # 枕边 Bedside · 隐私政策 / Privacy Policy
 
-*生效日期 / Effective date: 2026-04-25*
+*生效日期 / Effective date: 2026-05-01*
 
 ---
 
@@ -19,7 +19,7 @@
 
 ### 本地存储的数据
 
-为了本应用正常运作，下列数据只保存在你这台设备上，具体位置是 App 的 App Group 容器（`group.com.bedside.shared`）和系统 Keychain：
+为了本应用正常运作，下列数据只保存在你这台设备上，具体位置是 App 的 App Group 容器（`group.com.zach.bedside`）和系统 Keychain：
 
 - 你设置的屏蔽窗口（开始 / 结束时间、启用状态）
 - 你通过系统 Screen Time 选择器选中的 App（以 Apple 提供的不透明 token 形式）
@@ -70,7 +70,7 @@
 
 ### What is stored locally
 
-For the App to function, the following is stored on your device (in the App Group container `group.com.bedside.shared` and the system Keychain):
+For the App to function, the following is stored on your device (in the App Group container `group.com.zach.bedside` and the system Keychain):
 
 - Your block windows (start / end, enabled flag)
 - The apps you picked via the system's Screen Time app picker (as opaque tokens provided by Apple)
